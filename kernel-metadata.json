@@ -1,0 +1,24 @@
+{
+  "id": "orion99/markov-chain-nlp",
+  "id_no": 13029822,
+  "title": "Markov Chain NLP",
+  "code_file": "markov-chain-nlp.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "text",
+    "nlp"
+  ],
+  "dataset_sources": [
+    "idevji1/sherlock-holmes-stories"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:4f6e43acfca0480f0c0e8f3949c2998262cfb1d8e59b05142defc521478357fd",
+  "machine_shape": "None"
+}
